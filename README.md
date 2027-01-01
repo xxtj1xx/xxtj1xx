@@ -5,4 +5,7 @@ I build tools for the Omarchy desktop by directing AI coding agents — spec, re
 - **Plugin Matchmaker** — match store plugins to your machine. Listed in the Omarchy plugin store.
 - **Omarchy themes** in the official registry — Molten, Noctiluca, Rewind, Exoplanet Glass, and more.
 
+**Contributing to**
+- **voxtype** — clipboard-fallback fix merged upstream, shipping in 2.1.0.
+
 Everything here is built in the open, one verified change at a time.
