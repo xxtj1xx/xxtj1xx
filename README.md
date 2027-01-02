@@ -7,5 +7,6 @@ I build tools for the Omarchy desktop by directing AI coding agents — spec, re
 
 **Contributing to**
 - **voxtype** — clipboard-fallback fix merged upstream, shipping in 2.1.0.
+- **omarchy** — picker thumbnail background fix merged upstream.
 
 Everything here is built in the open, one verified change at a time.
